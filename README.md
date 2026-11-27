@@ -6,7 +6,7 @@ A personal expense-tracking dashboard built with **Python**, **Streamlit**, and 
 
 ## Live Demo
 
-[Open the deployed app](https://personal-expense-tracker.streamlit.app/)
+[Open the deployed app](https://personal-expense-tracker-3ia2rrzp9dzcnnnsbnxwxc.streamlit.app/)
 
 > If your Streamlit app uses a different URL, replace the link above with your actual deployed app URL.
 
